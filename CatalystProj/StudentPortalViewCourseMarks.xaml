@@ -1,0 +1,80 @@
+﻿<Page x:Class="CatalystProj.StudentPortalViewCourseMarks"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CatalystProj"
+        mc:Ignorable="d" Height="700" Width="1000" UseLayoutRounding="True" ScrollViewer.CanContentScroll="True" Background="#FFEAE9E5" >
+    <Grid>
+        <Frame x:Name="MainFrame" Panel.ZIndex="1" />
+        <Rectangle Stroke="Black" Margin="0,0,766,0" StrokeThickness="0" RadiusX="4" RadiusY="4" Fill="#FFE2E2E2">
+            <Rectangle.Effect>
+                <DropShadowEffect BlurRadius="12.7" Direction="315" ShadowDepth="5" Opacity="0.25"/>
+            </Rectangle.Effect>
+        </Rectangle>
+        <Image HorizontalAlignment="Left" Height="56" Margin="12,14,0,0" VerticalAlignment="Top" Width="56" Source="/machine-learning.png" RenderTransformOrigin="0.024,0.446"/>
+        <Rectangle
+        Height="42" Margin="10,355,0,0" Width="196" Fill="#FFD9D9D9" VerticalAlignment="Top" HorizontalAlignment="Left" RadiusX="10.444" RadiusY="10.444"/>
+        <Image
+        Margin="15,150,0,0" Width="28" VerticalAlignment="Top" Source="/home (1).png" Height="28" HorizontalAlignment="Left"/>
+        <Image
+        Margin="15,200,0,0" Width="28" VerticalAlignment="Top" Source="/copy-writing.png"  Height="28" HorizontalAlignment="Left"/>
+        <Image
+        Margin="15,239,0,0" Width="28" VerticalAlignment="Top" Source="/google-forms (1).png" Height="28" HorizontalAlignment="Left"/>
+        <Image
+        Margin="15,279,0,0" Width="28" VerticalAlignment="Top" Source="/gear.png" Height="28" HorizontalAlignment="Left"/>
+        <Image
+        Margin="15,320,0,0" VerticalAlignment="Top" Width="28" Source="/credit-card.png" Height="28" HorizontalAlignment="Left"/>
+        <Label Margin="61,18,790,618" Content="Catalyst" FontSize="32" FontFamily="Calisto MT" RenderTransformOrigin="0.5,0.5"/>
+        <Label Content="Marks" HorizontalAlignment="Left" Margin="274,47,0,0" VerticalAlignment="Top" FontSize="20" FontFamily="Sitka Text" FontWeight="Bold"/>
+        <Separator HorizontalAlignment="Left" Margin="274,80,0,0" VerticalAlignment="Top" Height="2" Width="691" BorderBrush="Black" Background="Black" BorderThickness="10,10,10,10"/>
+        <Button x:Name="BtnApplyForRole" Content="Apply for Role" HorizontalAlignment="Left" Margin="48,199,0,0" VerticalAlignment="Top" Background="{x:Null}" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Click="BtnClickedApplyForRole"/>
+        <Button x:Name="BtnMyApplications" Content="My Applications" HorizontalAlignment="Left" Margin="48,236,0,0" VerticalAlignment="Top" Background="{x:Null}" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Click="BtnClickedMyApplications"/>
+        <Button x:Name="BtnCurrentRoles" Content="Current Roles" HorizontalAlignment="Left" Margin="48,278,0,0" VerticalAlignment="Top" Background="{x:Null}" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Click="BtnClickedCurrentRoles"/>
+        <Button x:Name="BtnPayments" Content="Payments" HorizontalAlignment="Left" Margin="48,319,0,0" VerticalAlignment="Top" Background="{x:Null}" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Click="BtnClickedPayments"/>
+        <Button x:Name="BtnHome" Content="Home" HorizontalAlignment="Left" Margin="55,149,0,0" VerticalAlignment="Top" Background="{x:Null}" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Click="BtnClickedHome"/>
+        <DataGrid x:Name="MarksGrid" Margin="273,238,36,101" SelectionChanged="CoursesGrid_SelectionChanged">
+            <DataGrid.Columns>
+
+                <DataGridTextColumn Header="Assesment No"  CanUserResize="True" IsReadOnly="True" Width="90"/>
+                <DataGridTextColumn Header="Assesment Name"  CanUserResize="True" IsReadOnly="True" Width="140"/>
+                <DataGridTextColumn Header="Obt Marks" CanUserResize="True" IsReadOnly="True" Width="*"/>
+                <DataGridTextColumn Header="Total Marks"  CanUserResize="True" IsReadOnly="True" Width="*"/>
+                <DataGridTextColumn Header="Average"  CanUserResize="True" IsReadOnly="True" Width="*"/>
+                <DataGridTextColumn Header="Minimum"  CanUserResize="True" IsReadOnly="True" Width="*"/>
+                <DataGridTextColumn Header="Maximum"  CanUserResize="True" IsReadOnly="True" Width="*"/>
+                <DataGridTextColumn Header="Ins. Approval"  CanUserResize="True" IsReadOnly="True" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Button x:Name="BtnLogOut" Content="Log Out" HorizontalAlignment="Left" Margin="864,42,0,0" VerticalAlignment="Top" Background="#FF8D0404" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Foreground="White" Height="33" Width="100" Click="BtnClickedLogOut">
+            <Button.Template>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Border Background="{TemplateBinding Background}" 
+                        BorderBrush="{TemplateBinding BorderBrush}" 
+                        BorderThickness="{TemplateBinding BorderThickness}" 
+                        CornerRadius="15">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Image
+            Margin="15,362,0,0" VerticalAlignment="Top" Width="28" Source="/exam (1).png" Height="28" HorizontalAlignment="Left"/>
+        <Button x:Name="BtnViewMarks" Content="View Marks" HorizontalAlignment="Left" Margin="48,362,0,0" VerticalAlignment="Top" Background="{x:Null}" BorderBrush="{x:Null}" FontSize="20" FontFamily="Sitka Text" Click="BtnClickedViewMarks"/>
+
+        <Label x:Name="lblErr" Content="No Evaluation Added Currently" HorizontalAlignment="Left" Margin="461,193,0,0" VerticalAlignment="Top" FontSize="18" FontFamily="Sitka Text"/>
+        <Label Content="Student ID:" HorizontalAlignment="Left" Margin="274,102,0,0" VerticalAlignment="Top" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblStdId" Content="22I-1234" HorizontalAlignment="Left" Margin="363,102,0,0" VerticalAlignment="Top" FontSize="15"/>
+        <Label Content="Student Name:" HorizontalAlignment="Left" Margin="484,102,0,0" VerticalAlignment="Top" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblStdName" Content="XYZ" HorizontalAlignment="Left" Margin="605,102,0,0" VerticalAlignment="Top" FontSize="15"/>
+        <Label Content="Semester:" HorizontalAlignment="Left" Margin="790,102,0,0" VerticalAlignment="Top" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblAssitantName_Copy" Content="Spring 2024" HorizontalAlignment="Left" Margin="868,102,0,0" VerticalAlignment="Top" FontSize="15"/>
+        <Label Content="Course ID:" HorizontalAlignment="Left" Margin="274,142,0,0" VerticalAlignment="Top" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblCrsId" Content="22I-1234" HorizontalAlignment="Left" Margin="363,142,0,0" VerticalAlignment="Top" FontSize="15"/>
+        <Label Content="Course Title:" HorizontalAlignment="Left" Margin="484,143,0,0" VerticalAlignment="Top" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblCrsName" Content="XYZ" HorizontalAlignment="Left" Margin="587,142,0,0" VerticalAlignment="Top" FontSize="15"/>
+        <Label Content="Credit Hr:" HorizontalAlignment="Left" Margin="790,143,0,0" VerticalAlignment="Top" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblCrHr" Content="3" HorizontalAlignment="Left" Margin="868,142,0,0" VerticalAlignment="Top" FontSize="15"/>
+    </Grid>
+</Page>

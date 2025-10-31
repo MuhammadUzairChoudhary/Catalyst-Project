@@ -1,0 +1,381 @@
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.AssemblyReference.cache
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalApplyForRole.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalHome.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\App.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj_MarkupCompile.cache
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj_MarkupCompile.lref
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\CatalystProj.exe.config
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\CatalystProj.exe
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\CatalystProj.pdb
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalApplyForRole.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalHome.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.g.resources
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.Properties.Resources.resources
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.GenerateResource.cache
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.CoreCompileInputs.cache
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.exe
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\CatalystProj.pdb
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalMyApplications.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalMyApplications.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\App.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalCurrentRoles.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalPayments.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalCurrentRoles.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalPayments.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalEvaluations.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalSemesterControl.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalAddEvaluation.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalReceivedApplications.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalViewEvaluation.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\AdminPortalPayments.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\AdminPortalReceivedApplications.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\AdminPortalPayments.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\AdminPortalReceivedApplications.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalAddEvaluation.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalEvaluations.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalReceivedApplications.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalSemesterControl.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalViewEvaluation.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\Login.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\Login.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Azure.Core.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Azure.Identity.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Dapper.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Buffers.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.IO.FileSystem.AccessControl.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Memory.Data.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Memory.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.AccessControl.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.Permissions.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Text.Json.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.ValueTuple.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Azure.Core.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Azure.Identity.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Dapper.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Buffers.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.IO.FileSystem.AccessControl.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Memory.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Memory.Data.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.AccessControl.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.Cryptography.ProtectedData.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.Permissions.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Text.Json.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\System.ValueTuple.xml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\Catalyst.2DDEA2E8.Up2Date
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\AdminPortalHome.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalHome.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\AdminPortalHome.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalHome.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewAttendance.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewAttendance.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalCourses.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalMarkAttendance.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalCourses.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\TeacherPortalMarkAttendance.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalCourses.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewMarks.g.cs
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalCourses.baml
+C:\Users\Muhammad Uzair Ch\source\repos\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewMarks.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.AssemblyReference.cache
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.SuggestedBindingRedirects.cache
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalHome.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalPayments.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalReceivedApplications.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\Login.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalAddEvaluation.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalApplyForRole.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCourses.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCurrentRoles.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalHome.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalMyApplications.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalPayments.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewAttendance.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewMarks.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalCourses.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalEvaluations.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalHome.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalMarkAttendance.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalReceivedApplications.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalSemesterControl.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalViewEvaluation.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\App.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj_MarkupCompile.cache
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj_MarkupCompile.lref
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.exe
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.pdb
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\CatalystProj.exe.config
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\CatalystProj.exe
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\CatalystProj.pdb
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Core.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Identity.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Dapper.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Buffers.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IO.FileSystem.AccessControl.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.Data.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Numerics.Vectors.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.AccessControl.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Cryptography.ProtectedData.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Permissions.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Principal.Windows.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Encodings.Web.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Json.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.ValueTuple.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Core.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Identity.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Dapper.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Buffers.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IO.FileSystem.AccessControl.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.Data.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Numerics.Vectors.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.AccessControl.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Cryptography.ProtectedData.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Permissions.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Principal.Windows.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Encodings.Web.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Json.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.ValueTuple.xml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\App.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalHome.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalPayments.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalReceivedApplications.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\Login.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalAddEvaluation.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalApplyForRole.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCourses.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCurrentRoles.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalHome.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalMyApplications.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalPayments.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewAttendance.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewMarks.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalCourses.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalEvaluations.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalHome.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalMarkAttendance.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalReceivedApplications.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalSemesterControl.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalViewEvaluation.baml
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.g.resources
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.Properties.Resources.resources
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.GenerateResource.cache
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.CoreCompileInputs.cache
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.CopyComplete
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewCourseMarks.g.cs
+D:\Education\Programming\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewCourseMarks.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.AssemblyReference.cache
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.SuggestedBindingRedirects.cache
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalHome.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalPayments.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalReceivedApplications.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\Login.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalAddEvaluation.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalApplyForRole.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCourses.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCurrentRoles.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalHome.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalMyApplications.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalPayments.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewAttendance.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewCourseMarks.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewMarks.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalCourses.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalEvaluations.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalHome.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalMarkAttendance.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalReceivedApplications.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalSemesterControl.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalViewEvaluation.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\App.g.cs
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj_MarkupCompile.cache
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj_MarkupCompile.lref
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.exe
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.pdb
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\CatalystProj.exe.config
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\CatalystProj.exe
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\CatalystProj.pdb
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Core.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Identity.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Dapper.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Buffers.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IO.FileSystem.AccessControl.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.Data.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Numerics.Vectors.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.AccessControl.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Cryptography.ProtectedData.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Permissions.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Principal.Windows.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Encodings.Web.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Json.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.ValueTuple.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Core.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Azure.Identity.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Dapper.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.Identity.Client.Extensions.Msal.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Buffers.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.IO.FileSystem.AccessControl.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Memory.Data.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Numerics.Vectors.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.AccessControl.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Cryptography.ProtectedData.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Permissions.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Security.Principal.Windows.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Encodings.Web.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Text.Json.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\System.ValueTuple.xml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\App.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalHome.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalPayments.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\AdminPortalReceivedApplications.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\Login.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalAddEvaluation.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalApplyForRole.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCourses.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalCurrentRoles.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalHome.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalMyApplications.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalPayments.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewAttendance.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewCourseMarks.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\StudentPortalViewMarks.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalCourses.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalEvaluations.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalHome.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalMarkAttendance.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalReceivedApplications.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalSemesterControl.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\TeacherPortalViewEvaluation.baml
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.g.resources
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.Properties.Resources.resources
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.GenerateResource.cache
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.CoreCompileInputs.cache
+D:\Education\Core CS\Database Systems\Project Versions\CatalystProj (2)\CatalystProj\CatalystProj\obj\Debug\CatalystProj.csproj.CopyComplete
